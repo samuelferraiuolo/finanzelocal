@@ -1,15 +1,14 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-  
-</body>
-</html>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Tracker Finanze Personali</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Manifest per la PWA -->
     <link rel="manifest" href="manifest.json">
-      <!-- Collega il file logico esterno -->
+    <!-- Collega il file logico esterno -->
     <script src="app.js"></script>
 </head>
 <body class="bg-gray-50 text-gray-800 font-sans antialiased p-4 md:p-8">
@@ -103,6 +102,8 @@
         </section>
 
     </div>
+    
+    <!-- Script Service Worker per la PWA -->
     <script>
         if ('serviceWorker' in navigator) {
             window.addEventListener('load', () => {
@@ -116,7 +117,5 @@
             });
         }
     </script>
-</body>
-</html>
 </body>
 </html>
